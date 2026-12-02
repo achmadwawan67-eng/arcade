@@ -1,0 +1,6 @@
+{
+  "name": "Kinetic Arcade",
+  "description": "Multi-game 2D arcade platform with user accounts, Google sign-in, and a responsive high-score and profile dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
